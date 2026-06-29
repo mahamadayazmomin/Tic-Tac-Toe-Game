@@ -19,4 +19,4 @@ Welcome to the Tic-Tac-Toe game! This is a simple two-player game where you can 
 
 ## Demo
 
-You can check out a live demo of this Tic-Tac-Toe game [here](https://mahamadayazmomin.github.io/Tic-Tac-Toe-Game).
+You can check out a live demo of this Tic-Tac-Toe game [here](https://mahamadayaz.github.io/Tic-Tac-Toe-Game).
